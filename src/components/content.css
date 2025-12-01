@@ -1,0 +1,30 @@
+.cards-div{
+    position: absolute;
+    top: 57%;
+    /* background-color: aquamarine; */
+    height: 430px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.cards {
+    height: 395px;
+    width: 360px;
+    background-color: white;
+    margin: 10px;
+    padding: 20px;
+}
+
+.cards img {
+    height: 130px;
+    width: 160px;
+    padding: 10px 15px 10px 0px;
+}
+.bike-div{
+    position: absolute;
+    top: 118%;
+    height: 40%;
+    width: 100%;
+    padding: 20px;
+    /* background-color: yellow; */
+}
